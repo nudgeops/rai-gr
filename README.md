@@ -26,7 +26,7 @@ presenta alcune limitazioni:
 Cosa fa questo script
 ---------------------
 Questo è un *quick and dirty* script che avvia il playback dell'ultima edizione
-disponibile del Giornale Radio Rai prescelto (1, 2 o 3) con VLC Media Player.
+disponibile del Giornale Radio Rai prescelto (1, 2 o 3) con mplayer (configurabile in `MEDIA_PLAYER`).
 
 Requisiti
 ---------
@@ -37,14 +37,14 @@ Requisiti
 * `BeautifulSoup`
 
 Sul sistema operativo Ubuntu è possibile installare `mechanize` e `BeautifulSoup`
-con i il comando `sudo apt-get install python-mechanize python-beautifulsoup`
+con il comando `sudo apt-get install python-mechanize python-beautifulsoup`
 
 Questo script, ovviamente, necessita di una connessione a Internet.
 
 Come usare questo script
 ------------------------
 E' possibile avviare questo script dalla linea di comando usando un comando
-simile a questo: `python rai-gr 1`
+simile a questo: `python rai-gr.py 1`
 
 Questo script prende un unico argomento, che corrisponde al giornale radio (1,
 2 o 3) che si desidera ascoltare.
